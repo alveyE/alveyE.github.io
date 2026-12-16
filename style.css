@@ -123,6 +123,32 @@ a {
   height: auto;
 }
 
+.job-logo-placeholder {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 200px;
+  height: 200px;
+  margin: 0 auto;
+  border: 1px solid #ddd;
+  border-radius: 8px;
+  font-size: 36px;
+  color: var(--primary);
+}
+
+.project-logo-placeholder {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 100%;
+  aspect-ratio: 1;
+  border: 1px solid #ddd;
+  border-radius: 5px;
+  font-size: 24px;
+  color: var(--primary);
+  margin: 0;
+}
+
 .project-showcase {
   padding-top: 20px;
   margin: 0 auto;
@@ -225,8 +251,15 @@ p {
     padding-left: 10px;
   }
 
-  .job img {
+  .job img,
+  .job-logo-placeholder {
     max-width: 150px;
+  }
+
+  .job-logo-placeholder {
+    width: 150px;
+    height: 150px;
+    font-size: 28px;
   }
 }
 
@@ -258,10 +291,15 @@ p {
     text-align: center;
   }
 
-  .project img {
+  .project img,
+  .project-logo-placeholder {
     width: 80px;
     height: 80px;
     margin: 0 auto;
+  }
+
+  .project-logo-placeholder {
+    font-size: 18px;
   }
 
   .project-content {
@@ -274,8 +312,15 @@ p {
     text-align: center;
   }
 
-  .job img {
+  .job img,
+  .job-logo-placeholder {
     max-width: 120px;
+  }
+
+  .job-logo-placeholder {
+    width: 120px;
+    height: 120px;
+    font-size: 24px;
   }
 
   p {
@@ -296,10 +341,17 @@ p {
   }
 
   .job img,
+  .job-logo-placeholder,
   #resumakeImg,
   #fractylImg,
   #datafyImg {
     max-width: 100px;
     height: auto;
+  }
+
+  .job-logo-placeholder {
+    width: 100px;
+    height: 100px;
+    font-size: 20px;
   }
 }
